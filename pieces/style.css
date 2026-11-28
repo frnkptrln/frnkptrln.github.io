@@ -1043,11 +1043,16 @@
         grid-column: 2;
         margin-top: 1rem;
     }
+
+    /* Four entries no longer fit on one line here. */
+    .feldwesen-foot {
+        align-items: flex-start;
+        flex-direction: column;
+    }
 }
 
 @media (max-width: 720px) {
     .golem-foot,
-    .feldwesen-foot,
     .nonserviam-foot,
     .wil-foot {
         align-items: flex-start;
