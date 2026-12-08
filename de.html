@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>frnkptrln — eine Homepage für Gedanken</title>
+    <title>frnkptrln — eine startseite für gedanken</title>
     <meta
         name="description"
-        content="Ein Foyer für Gedanken, aus denen Notizen, Systeme, Räume, Stücke, Experimente und Maschinen werden."
+        content="ein foyer für gedanken, aus denen notizen, systeme, räume, stücke, spiele, experimente und maschinen werden."
     >
     <link rel="alternate" hreflang="en" href="./">
     <link rel="alternate" hreflang="de" href="de.html">
@@ -15,137 +15,120 @@
     <meta name="theme-color" content="#0b0c0b">
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=20261028-1">
+    <link rel="stylesheet" href="style.css?v=20261201-foyer">
 </head>
-<body>
-    <a class="skip-link" href="#foyer">Zu den Türen springen</a>
+<body class="home-page">
+    <a class="skip-link" href="#foyer">zu den türen springen</a>
 
     <header class="site-header">
-        <nav class="site-nav" aria-label="Hauptnavigation">
-            <a class="site-mark" href="#top" aria-label="Zurück zum Anfang">
+        <nav class="site-nav" aria-label="hauptnavigation">
+            <a class="site-mark" href="#top" aria-label="zurück zum anfang">
                 frnkptrln<span aria-hidden="true">_</span>
             </a>
             <div class="nav-links">
-                <a href="#thinking">Denken</a>
-                <a href="#rooms">Räume</a>
-                <a href="#pieces">Stücke</a>
-                <a href="#experiments">Experimente</a>
-                <a href="#machines">Maschinen</a>
-                <span class="language-switch">
-                    <a href="./" lang="en" hreflang="en" aria-label="English" data-language-switch>EN</a>
-                    <a href="de.html" lang="de" hreflang="de" aria-label="Deutsch" data-language-switch aria-current="page">DE</a>
-                </span>
+                <a href="#thinking">denken</a>
+                <a href="#rooms">räume</a>
+                <a href="#pieces">stücke</a>
+                <a href="#play">spielen</a>
+                <a href="#experiments">experimente</a>
+                <a href="#machines">maschinen</a>
             </div>
+            <span class="language-switch">
+                <a href="./" lang="en" hreflang="en" aria-label="English" data-language-switch>en</a>
+                <a href="de.html" lang="de" hreflang="de" aria-label="Deutsch" data-language-switch aria-current="page">de</a>
+            </span>
         </nav>
     </header>
 
     <main id="top">
         <section class="hero" aria-labelledby="hero-title">
-            <p class="eyebrow">eine Homepage für Gedanken · Berlin</p>
-            <h1 id="hero-title">
-                <span>Manche Gedanken werden zu Notizen.</span>
-                <span>Manche werden zu Systemen.</span>
-                <span>Manche werden zu Räumen.</span>
-                <span>Manche werden zu Stücken.</span>
-                <span>Manche werden zu Maschinen.</span>
-            </h1>
-            <p class="hero-intro">
-                Hier ist ihr Foyer. Ein Ort für offene Fragen und die Formen, die sie annehmen.
-            </p>
-
-            <div class="hero-bottom">
-                <p class="terminal-line" aria-hidden="true">
-                    <span class="prompt">~$</span>
-                    <span id="typed-text">Frage -&gt; ?</span><span class="caret">_</span>
-                </p>
-                <a class="door-link" href="#foyer">Eine Tür wählen <span aria-hidden="true">↓</span></a>
+            <div class="hero-copy">
+                <p class="eyebrow">eine startseite für gedanken · berlin</p>
+                <h1 id="hero-title">
+                    <span>manche gedanken werden zu notizen.</span>
+                    <span>manche werden zu räumen.</span>
+                    <span>manche werden zu stücken.</span>
+                </h1>
             </div>
+            <a class="featured-work" href="https://frnkptrln.github.io/feldwesen/?lang=de">
+                <img src="pieces/stills/feldwesen.jpg" width="960" height="540" alt="">
+                <span class="featured-caption">
+                    <span class="featured-title" lang="de">feldwesen</span>
+                    <span class="featured-action">die kolonie betreten <span aria-hidden="true">→</span></span>
+                </span>
+            </a>
         </section>
 
         <section class="foyer" id="foyer" aria-labelledby="foyer-title">
             <div class="section-intro">
-                <p class="section-number">00 / Foyer</p>
-                <div>
-                    <h2 id="foyer-title">Fünf Wege hinein.</h2>
-                    <p>Eine Auswahl. Der Weg dazwischen bleibt dir überlassen.</p>
-                </div>
+                <h2 id="foyer-title">sechs türen</h2>
+                <p class="terminal-line" aria-hidden="true">
+                    <span class="prompt">~$</span>
+                    <span>frage -&gt; raum_</span>
+                </p>
             </div>
 
             <div class="threshold-grid">
                 <article class="threshold threshold-thinking" id="thinking">
                     <div class="threshold-topline">
-                        <span>01 / Denken</span>
+                        <span>01 / denken</span>
                         <span class="door-state">offen</span>
                     </div>
                     <div class="threshold-body">
-                        <h3>
-                            <a href="https://frnkptrln.github.io/systems-and-intelligence/">
-                                Denken
-                            </a>
-                        </h3>
+                        <h3><a href="https://frnkptrln.github.io/systems-and-intelligence/" hreflang="en">denken</a></h3>
                         <p>
-                            Notizen, Modelle und Experimente zum Ausprobieren. Es geht um Intelligenz, Identität, Lernen, Emergenz und die Grenzen dessen, was sich aus Beobachtungen schließen lässt.
+                            notizen, modelle und experimente zum ausprobieren. es geht um intelligenz, identität, lernen, emergenz und die grenzen dessen, was sich aus beobachtungen schließen lässt.
                         </p>
                     </div>
-                    <nav class="threshold-paths" aria-label="Wege ins Denken">
-                        <a href="https://frnkptrln.github.io/systems-and-intelligence/">
-                            Das Notizbuch öffnen <span aria-hidden="true">↗</span>
+                    <nav class="threshold-paths" aria-label="wege ins denken">
+                        <a href="https://frnkptrln.github.io/systems-and-intelligence/" hreflang="en">
+                            das notizbuch öffnen · englisch <span aria-hidden="true">↗</span>
                         </a>
-                        <a href="https://frnkptrln.github.io/systems-and-intelligence/thinking-space/">
-                            Offene Fragen
+                        <a href="https://frnkptrln.github.io/systems-and-intelligence/thinking-space/" hreflang="en">
+                            offene fragen · englisch
                         </a>
-                        <a href="https://frnkptrln.github.io/systems-and-intelligence/theory/core/mathematical-axioms/">
-                            Grundlagen
+                        <a href="https://frnkptrln.github.io/systems-and-intelligence/theory/core/mathematical-axioms/" hreflang="en">
+                            grundlagen · englisch
                         </a>
                         <a href="studies/de.html">
-                            Studien und Publikationen
+                            studien und publikationen
                         </a>
                     </nav>
                 </article>
 
                 <article class="threshold threshold-rooms" id="rooms">
                     <div class="threshold-topline">
-                        <span>02 / Räume</span>
+                        <span>02 / räume</span>
                         <span class="door-state">offen</span>
                     </div>
                     <div class="threshold-body">
-                        <h3>
-                            <a href="https://frnkptrln.github.io/a-house-in-conversation/">
-                                Räume
-                            </a>
-                        </h3>
+                        <h3><a href="https://frnkptrln.github.io/a-house-in-conversation/" hreflang="en">räume</a></h3>
                         <p>
-                            Ein Haus, im Gespräch entstanden. Hier gibt es Sprache, Farbe, Wachstum, Klänge und Türen, die sich vielleicht erst später zeigen.
+                            ein haus, im gespräch entstanden. hier gibt es sprache, farbe, wachstum, klänge und türen, die sich vielleicht erst später zeigen.
                         </p>
                     </div>
-                    <nav class="threshold-paths" aria-label="Wege ins Haus">
-                        <a href="https://frnkptrln.github.io/a-house-in-conversation/">
-                            Das Haus betreten <span aria-hidden="true">→</span>
+                    <nav class="threshold-paths" aria-label="wege ins haus">
+                        <a href="https://frnkptrln.github.io/a-house-in-conversation/" hreflang="en">
+                            das haus betreten · englisch <span aria-hidden="true">→</span>
                         </a>
                         <a href="https://github.com/frnkptrln/a-house-in-conversation">
-                            So ist es entstanden <span aria-hidden="true">↗</span>
+                            so ist es entstanden <span aria-hidden="true">↗</span>
                         </a>
                     </nav>
                 </article>
 
                 <article class="threshold threshold-pieces threshold-sound" id="pieces">
                     <div class="threshold-topline">
-                        <span>03 / Stücke</span>
-                        <span class="door-state">im Wandel</span>
+                        <span>03 / stücke</span>
+                        <span class="door-state">im wandel</span>
                     </div>
                     <div class="threshold-body">
-                        <h3>
-                            <a href="pieces/de.html">
-                                Stücke
-                            </a>
-                        </h3>
-                        <p>
-                            Arbeiten für den Browser aus Klang, bewegten Bildern, Text und Code. Kleine Welten, jede mit ihrem eigenen Tempo, in denen die Medien ineinander übergehen.
-                        </p>
+                        <h3><a href="pieces/de.html">stücke</a></h3>
+                        <p>hör, wann aus pulsen ein ton wird. oder folge einer zelle durchs bild.</p>
                     </div>
-                    <nav class="threshold-paths" aria-label="Wege zu den Stücken">
+                    <nav class="threshold-paths" aria-label="wege zu den stücken">
                         <a href="pieces/de.html">
-                            Zu den Stücken <span aria-hidden="true">→</span>
+                            zu den stücken <span aria-hidden="true">→</span>
                         </a>
                         <a href="pieces/golem-xiv/de.html">
                             golem xiv
@@ -153,77 +136,81 @@
                         <a href="pieces/non-serviam/de.html">
                             non serviam
                         </a>
-                        <a href="pieces/de.html#feldwesen" lang="de">Feldwesen</a>
+                        <a href="pieces/de.html#feldwesen" lang="de">feldwesen</a>
                         <a href="pieces/gerechnet/de.html" lang="de">
-                            <span lang="de">Gerechnet</span> · Filme ohne Kamera
+                            <span lang="de">gerechnet</span> · filme ohne kamera
                         </a>
-                        <a href="pieces/what-its-like/de.html">
+                        <a href="pieces/what-its-like/de.html" lang="en">
                             what it's like
                         </a>
                         <a href="pieces/de.html#listening-fields">
-                            Hörfelder
+                            hörfelder
                         </a>
+                    </nav>
+                </article>
+
+                <article class="threshold threshold-play" id="play">
+                    <div class="threshold-topline">
+                        <span>04 / spielen</span>
+                    </div>
+                    <div class="threshold-body">
+                        <h3><a href="play/de.html">spielen</a></h3>
+                        <p data-play-invitation>spiel eine runde pinball zero. nebenraum und die cyberia-demo sind noch in der werkstatt. einen ersten einblick gibt es hier.</p>
+                    </div>
+                    <nav class="threshold-paths" aria-label="wege zu den spielen">
+                        <a href="play/de.html">
+                            zu den spielen <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="https://frnkptrln.github.io/flipper-zero-pinball/" hreflang="en">direkt zum flipper · englisch</a>
                     </nav>
                 </article>
 
                 <article class="threshold threshold-experiments" id="experiments">
                     <div class="threshold-topline">
-                        <span>04 / Experimente</span>
-                        <span class="door-state">instabil</span>
+                        <span>05 / experimente</span>
                     </div>
                     <div class="threshold-body">
-                        <h3>
-                            <a href="https://github.com/frnkptrln?tab=repositories">
-                                Experimente
-                            </a>
-                        </h3>
+                        <h3>experimente</h3>
                         <p>
-                            Was liest eine Maschine in einer Geschichte? Wo tauchen gestohlene Daten wieder auf? Aus solchen Fragen sind hier Programme entstanden.
+                            was liest eine maschine in einer geschichte? wo tauchen gestohlene daten wieder auf? aus solchen fragen sind hier programme entstanden.
                         </p>
                     </div>
-                    <nav class="threshold-paths experiment-list" aria-label="Ausgewählte Experimente">
+                    <nav class="threshold-paths experiment-list" aria-label="ausgewählte experimente">
                         <a href="https://github.com/frnkptrln/the-weaving-void">
                             <span>the-weaving-void</span>
-                            <small>Prosa, die auch Programm ist</small>
+                            <small>prosa, die auch programm ist</small>
                         </a>
                         <a href="https://github.com/frnkptrln/the-crawling-void">
                             <span>the-crawling-void</span>
-                            <small>Leaks defensiv auswerten</small>
+                            <small>datenlecks untersuchen</small>
                         </a>
-                        <a href="https://frnkptrln.github.io/the-weaving-sound/">
+                        <a href="https://frnkptrln.github.io/the-weaving-sound/" hreflang="en">
                             <span>the-weaving-sound</span>
-                            <small>Klangstücke anhören</small>
-                        </a>
-                        <a href="https://frnkptrln.github.io/flipper-zero-pinball/">
-                            <span>pinball zero</span>
-                            <small>Im Browser spielen</small>
+                            <small>hören · begleittexte auf englisch</small>
                         </a>
                     </nav>
+                    <a class="all-experiments" href="https://github.com/frnkptrln?tab=repositories">alle projekte auf github <span aria-hidden="true">↗</span></a>
                 </article>
 
                 <article class="threshold threshold-machines" id="machines">
                     <div class="threshold-topline">
-                        <span>05 / Maschinen</span>
+                        <span>06 / maschinen</span>
                         <span class="door-state">spielt</span>
                     </div>
                     <div class="threshold-body">
-                        <h3>
-                            <a href="machines/de.html">
-                                Maschinen
-                            </a>
-                        </h3>
+                        <h3><a href="machines/de.html">maschinen</a></h3>
                         <p>
-                            Für Small Machines sind eigene Browserinstrumente und drei Alben entstanden. Aus den Partituren wurden sieben Filme errechnet. SID/65 und PAULA/68, allein und zusammen.
+                            für small machines sind eigene browserinstrumente und drei alben entstanden. aus den partituren wurden sieben filme errechnet. SID/65 und PAULA/68, allein und zusammen.
                         </p>
                     </div>
-                    <nav class="threshold-paths film-list" aria-label="Die Filme">
+                    <nav class="threshold-paths film-list" aria-label="die filme">
                         <a href="machines/de.html">
-                            <span>Die Filme</span>
-                            <small>allein und zusammen · sieben Filme</small>
+                            <span>die filme</span>
+                            <small>allein und zusammen · sieben filme</small>
                         </a>
                         <a href="machines/de.html#playlist">
-                            <span>Wiedergabeliste</span>
-                            <small>17:11 · in Reihenfolge abspielen</small>
+                            <span>wiedergabeliste</span>
+                            <small>17:11 · in reihenfolge abspielen</small>
                         </a>
                         <a href="machines/de.html#drei-stimmen-im-neon">
                             <span>drei stimmen im neon</span>
@@ -238,8 +225,8 @@
                             <small>SID/65 × PAULA/68 · 2:47</small>
                         </a>
                         <a href="https://github.com/frnkptrln/small-machines">
-                            <span>So ist es entstanden</span>
-                            <small>Zum Repository ↗</small>
+                            <span>so ist es entstanden</span>
+                            <small>zum quelltext ↗</small>
                         </a>
                     </nav>
                 </article>
@@ -249,18 +236,18 @@
 
     <footer class="site-footer">
         <div class="signature">
-            <span>Frank Peterlein · Berlin</span>
+            <span>frank peterlein · berlin</span>
             <span aria-hidden="true">¯\_(ツ)_/¯</span>
         </div>
-        <nav class="elsewhere" aria-label="Weitere Links">
-            <a href="https://github.com/frnkptrln" rel="me">GitHub</a>
-            <a href="https://www.linkedin.com/in/frnkptrln" rel="me">LinkedIn</a>
-            <a href="https://www.youtube.com/@frnkptrln" rel="me">YouTube</a>
-            <a href="legal/de.html">Impressum &amp; Datenschutz</a>
+        <nav class="elsewhere" aria-label="weitere links">
+            <a href="https://github.com/frnkptrln" rel="me">github</a>
+            <a href="https://www.linkedin.com/in/frnkptrln" rel="me">linkedin</a>
+            <a href="https://www.youtube.com/@frnkptrln" rel="me">youtube</a>
+            <a href="legal/de.html">impressum &amp; datenschutz</a>
             <span id="year"></span>
         </nav>
     </footer>
 
-    <script src="script.js?v=20261028-1"></script>
+    <script src="script.js?v=20261201-calm"></script>
 </body>
 </html>

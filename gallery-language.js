@@ -39,16 +39,18 @@
             }
 
             currentCopy.forEach((node, i) => node.replaceWith(translatedCopy[i]));
-            const playingNote = translation.body.dataset.playingNote;
+            const notes = translation.body.dataset;
+            document.body.dataset.playingNote = notes.playingNote;
+            if (notes.loadingNote) document.body.dataset.loadingNote = notes.loadingNote;
             for (const slot of slots) {
                 const unopened = slot.querySelector(poster);
                 if (unopened) {
                     unopened.replaceWith(translation.getElementById(slot.id).querySelector(poster));
                 } else {
-                    slot.querySelector(".piece-foot > span").textContent = playingNote;
+                    const key = slot.querySelector("iframe").dataset.noteKey || "playingNote";
+                    slot.querySelector(".piece-foot > span").textContent = notes[key];
                 }
             }
-            document.body.dataset.playingNote = playingNote;
             document.documentElement.lang = link.hreflang;
             document.title = translation.title;
             document.querySelector('meta[name="description"]').content =

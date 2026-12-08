@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="de" href="?lang=de">
 <title>temporal binding — one train, two readings</title>
 <meta name="description" content="An interactive Web Audio study of the threshold where separate events become rhythm, flutter, and pitch.">
@@ -142,9 +142,9 @@
 <body>
 
 <nav class="study-nav" aria-label="Study navigation">
-  <a class="return" href="../../pieces/#temporal-binding" data-de="← Zurück zu den Stücken">← Back to Pieces</a>
+  <a class="return" href="../../pieces/index.html#temporal-binding" data-de="← Zurück zu den Stücken">← Back to Pieces</a>
   <span class="languages">
-    <a href="./" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="index.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
     <span aria-hidden="true">/</span>
     <a href="?lang=de" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
   </span>
@@ -457,7 +457,7 @@
     description.content = german ? "Eine interaktive Hörstudie darüber, wie einzelne Impulse zu Rhythmus, Flattern und Tonhöhe werden." : englishDescription;
     for (const {node, english} of labels) node.textContent = german ? node.dataset.de : english;
     document.querySelector(".study-nav").setAttribute("aria-label", german ? "Navigation der Klangstudie" : "Study navigation");
-    document.querySelector(".return").href = german ? "../../pieces/de.html#temporal-binding" : "../../pieces/#temporal-binding";
+    document.querySelector(".return").href = german ? "../../pieces/de.html#temporal-binding" : "../../pieces/index.html#temporal-binding";
     entrance.setAttribute("aria-label", german ? "Temporal binding starten" : entranceLabel);
     for (const link of languages) {
       const target = new URL(url);

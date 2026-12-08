@@ -3,11 +3,9 @@
 The public foyer for work by Frank Peterlein, hosted at
 [frnkptrln.github.io](https://frnkptrln.github.io).
 
-> Some thoughts become notes.  
-> Some become systems.  
-> Some become rooms.  
-> Some become pieces.  
-> Some become machines.
+> some thoughts become notes.<br>
+> some become rooms.<br>
+> some become pieces.
 
 The homepage is organized by the forms a thought can take rather than by repository
 status or professional category:
@@ -16,6 +14,7 @@ status or professional category:
   published studies and papers are listed on [`/studies/`](https://frnkptrln.github.io/studies/)
 - **Rooms** — `a-house-in-conversation` and related audiovisual work
 - **Pieces** — browser works across sound, moving image, text, and code
+- **Play / spielen** — the browser pinball table and a look at two games in development
 - **Experiments** — strange tools and executable questions
 - **Machines** — Small Machines: browser instruments, records and the films computed from their scores
 
@@ -97,6 +96,8 @@ Then open `http://localhost:8080`.
 ## License
 
 The site's code (its markup, scripts and stylesheets) is released under the MIT License (`LICENSE`).
+
+The homepage uses system fonts. The section pages use locally hosted Instrument Sans, distributed with its SIL Open Font License 1.1 in [assets/fonts](assets/fonts/).
 
 The pieces and the sound studies are released under CC BY-NC 4.0 (`LICENSES/CC-BY-NC-4.0.txt`) in whatever form they take, including the code that generates them, and so are the site's texts. The MIT License does not cover them. © 2026 Frank Peterlein.
 

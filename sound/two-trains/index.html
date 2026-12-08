@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="de" href="?lang=de">
 <title>two trains — one drift, two names</title>
-<meta name="description" content="An interactive Web Audio study in which two almost-identical clocks turn temporal drift into tremor, beating, and interval.">
+<meta name="description" content="An interactive sound study. Shorten the gap between pulses to hear them merge, then increase the detuning to hear two pitches.">
 <meta name="theme-color" content="#0b0a0e">
 <style>
   :root{
@@ -118,9 +118,9 @@
 <body>
 
 <nav class="study-nav" aria-label="Study navigation">
-  <a class="return" href="../../pieces/#two-trains" data-de="← Zurück zu den Stücken">← Back to Pieces</a>
+  <a class="return" href="../../pieces/index.html#two-trains" data-de="← Zurück zu den Stücken">← Back to Pieces</a>
   <span class="languages">
-    <a href="./" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="index.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
     <span aria-hidden="true">/</span>
     <a href="?lang=de" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
   </span>
@@ -448,10 +448,10 @@
     const lang = german ? "de" : "en";
     document.documentElement.lang = lang;
     document.title = german ? "Two trains – zwei Folgen driften auseinander" : englishTitle;
-    description.content = german ? "Eine interaktive Hörstudie mit zwei beinahe gleichen Uhren. Ihr Versatz wird zu Zittern, Schwebung und Intervall." : englishDescription;
+    description.content = german ? "Eine interaktive Hörstudie. Verkürze die Abstände, bis die Pulse verschmelzen. Erhöhe dann die Verstimmung, bis du zwei Tonhöhen hörst." : englishDescription;
     for (const {node, english} of labels) node.textContent = german ? node.dataset.de : english;
     document.querySelector(".study-nav").setAttribute("aria-label", german ? "Navigation der Klangstudie" : "Study navigation");
-    document.querySelector(".return").href = german ? "../../pieces/de.html#two-trains" : "../../pieces/#two-trains";
+    document.querySelector(".return").href = german ? "../../pieces/de.html#two-trains" : "../../pieces/index.html#two-trains";
     entrance.setAttribute("aria-label", german ? "Two trains starten" : entranceLabel);
     for (const link of languages) {
       const target = new URL(url);
