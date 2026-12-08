@@ -1,13 +1,15 @@
+.wil-page :is(.eyebrow, .piece-topline, .section-number) {
+    text-transform: none;
+}
+
 .wil-hero {
-    padding: clamp(4rem, 9vw, 7rem) 0 clamp(3rem, 6vw, 4.5rem);
+    padding: clamp(2.5rem, 5vw, 4.5rem) 0;
 }
 
 .wil-hero h1 {
-    color: var(--piece-bone);
-    font-size: clamp(2.8rem, 8vw, 7rem);
-    font-weight: 300;
-    letter-spacing: -0.05em;
-    line-height: 0.92;
+    color: var(--fg);
+    font: 500 clamp(2.125rem, 4.6vw, 3.5rem)/1.1 var(--font-body);
+    letter-spacing: -.025em;
 }
 
 .wil-hero-copy {
@@ -16,14 +18,14 @@
     align-items: end;
     grid-template-columns: minmax(18rem, 1fr) auto;
     gap: 3rem;
-    margin-top: clamp(2.5rem, 6vw, 4.5rem);
+    margin-top: clamp(1.5rem, 3.5vw, 2.75rem);
 }
 
 .wil-hero-copy > p {
     max-width: 46ch;
     color: var(--fg-soft);
-    font-size: clamp(1rem, 1.55vw, 1.18rem);
-    font-weight: 300;
+    font-size: 1.05rem;
+    font-weight: 400;
 }
 
 .wil-hero-copy dl {
@@ -38,16 +40,15 @@
 }
 
 .wil-hero-copy dt {
-    color: var(--piece-gold);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    color: var(--fg-soft);
+    font-size: .9rem;
+    font-variant-numeric: tabular-nums;
 }
 
 .wil-hero-copy dd {
     margin-top: 0.25rem;
     color: var(--fg-dim);
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
+    font-size: .8rem;
     line-height: 1.45;
 }
 
@@ -83,7 +84,7 @@
 }
 
 .wil-index {
-    padding: clamp(5rem, 10vw, 9rem) 0;
+    padding: clamp(3rem, 6vw, 5rem) 0;
     border-top: 0;
     scroll-margin-top: 2rem;
 }
@@ -91,7 +92,6 @@
 .wil-list {
     list-style: none;
     border-top: 1px solid var(--line);
-    font-family: var(--font-mono);
 }
 
 .wil-list li {
@@ -104,29 +104,26 @@
 }
 
 .wil-list-num {
-    color: var(--piece-bone);
-    font-size: 0.74rem;
-    letter-spacing: 0.08em;
+    color: var(--fg-dim);
+    font-size: .85rem;
 }
 
 .wil-list-title {
     color: var(--fg);
     font-family: var(--font-body);
-    font-size: clamp(1.05rem, 1.8vw, 1.35rem);
-    font-weight: 300;
+    font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+    font-weight: 500;
     letter-spacing: -0.02em;
 }
 
 .wil-list-kind {
     color: var(--fg-dim);
-    font-size: 0.62rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: .85rem;
 }
 
 .wil-list-time {
     color: var(--fg-dim);
-    font-size: 0.68rem;
+    font-size: .85rem;
     text-align: right;
     font-variant-numeric: tabular-nums;
 }
@@ -137,7 +134,7 @@
 }
 
 .wil-list-last .wil-list-kind {
-    color: var(--piece-blue);
+    color: var(--fg-dim);
 }
 
 .wil-note {
@@ -151,7 +148,7 @@
 .wil-note > p:last-child {
     max-width: 58ch;
     color: var(--fg-dim);
-    font-size: 0.88rem;
+    font-size: 1rem;
 }
 
 .wil-note a {
